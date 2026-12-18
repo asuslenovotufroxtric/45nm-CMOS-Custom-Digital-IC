@@ -1,0 +1,9 @@
+metric,unit,original,compound,reduction_pct,evidence_stage
+critical_delay,ps,76.1594,67.0201,12.0002,pre-layout PWL
+average_supply_power,uW,3.379,2.0282,39.9763,pre-layout VPULSE 8-16 ns
+layout_bounding_box_area,um^2,60.0875,49.7760,17.1608,layout geometry
+supply_energy_window,fJ,27.03,16.2256,39.9719,pre-layout VPULSE 8-16 ns
+ideal_inverse_critical_delay,GHz,13.1304,14.9209,-13.6363,pre-layout derived
+layout_bbox_width,um,10.450,12.200,-16.7464,layout geometry
+layout_bbox_height,um,5.750,4.080,29.0435,layout geometry
+reference_architecture_mos_count,devices,46,28,39.1304,topology count

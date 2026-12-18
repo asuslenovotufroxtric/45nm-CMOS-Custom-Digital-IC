@@ -1,0 +1,47 @@
+# Local inputs
+raw_data/
+*.docx
+*.pdf
+
+# Cadence workspaces, process kit and verification outputs
+*.oa
+*.gds
+*.gdsii
+*.oas
+*.oasis
+*.lib
+*.cdl
+*.scs
+*.sp
+*.spi
+*.spice
+*.pwl
+*.il
+*.ils
+*.rul
+*.rule
+*.psf
+*.trn
+*.raw
+*.log
+*.key
+*.lic
+cds.lib
+lib.defs
+.cdsinit
+.cdsenv
+PDK/
+gpdk*/
+psf/
+maestro/
+drc_*/
+lvs_*/
+
+# Local credentials and editor files
+.env
+.env.*
+*.pem
+*.pfx
+Thumbs.db
+Desktop.ini
+.DS_Store

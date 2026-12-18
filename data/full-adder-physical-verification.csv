@@ -1,0 +1,3 @@
+architecture,drc_rule_checks,drc_final_markers,drc_viewer_warnings,drc_viewer_errors,lvs_result,lvs_erc,lvs_extraction,lvs_viewer_warnings
+Original,562,0,10,0,MATCH,Empty,Clean,12
+Compound,562,0,9,1,MATCH,Empty,Clean,13

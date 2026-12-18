@@ -1,0 +1,9 @@
+group,original_max_ps,compound_max_ps,compound_change_pct
+A to S,61.6769,65.3342,5.9298
+B to S,63.6765,67.0201,5.2509
+Cin to S,27.9512,53.5274,91.5030
+A to Cout (P),74.4636,46.5302,-37.5128
+B to Cout (P),76.1594,47.8769,-37.1359
+A to Cout (G),36.4983,35.2116,-3.5254
+B to Cout (G),38.8131,41.0557,5.7779
+Cin to Cout,42.0200,35.1759,-16.2877

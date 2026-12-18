@@ -1,0 +1,7 @@
+architecture,category,initial_markers,final_markers,correction
+Original,Metal3 spacing,2,0,Overlapping same-net Metal3 patches closed the VDD gap
+Compound,Metal1 minimum area,48,0,Added Metal1 pads at gate and drain
+Compound,Metal2 minimum area,42,0,Added Metal2 pads at drain and source
+Compound,Metal4 minimum area,1,0,Added a pad at the X bridge
+Compound,N-well minimum width,2,0,Widened the shared N-well
+Compound,Poly interconnect spacing,48,0,Extended same-net poly straps

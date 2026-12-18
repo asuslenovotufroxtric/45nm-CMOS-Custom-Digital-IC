@@ -1,0 +1,30 @@
+circuit,metric,value,unit,evidence_type,measurement_condition
+TG D latch,hold_behavior_observed,true,boolean,functional_observation,"CLK low, D changes"
+Master-slave TG DFF,q_capture_at_1_ns,0,logic_level,functional_observation,Q after rising clock edge near 1 ns
+Master-slave TG DFF,q_capture_at_3_ns,1,logic_level,functional_observation,Q after rising clock edge near 3 ns
+Master-slave TG DFF,q_capture_at_5_ns,0,logic_level,functional_observation,Q after rising clock edge near 5 ns
+Master-slave TG DFF,q_capture_at_7_ns,1,logic_level,functional_observation,Q after rising clock edge near 7 ns
+Master-slave TG DFF,q_capture_at_9_ns,0,logic_level,functional_observation,Q after rising clock edge near 9 ns
+Modified TSPC DFF,setup_D_rising,13.8,ps,schematic_measurement,0.5 V edge crossing; short observed pass window
+Modified TSPC DFF,setup_D_falling,10.8,ps,schematic_measurement,0.5 V crossing; conservative passing point
+Modified TSPC DFF,setup_max,13.8,ps,derived_from_measurements,Maximum of rising and falling setup samples
+Modified TSPC DFF,hold_D_rising,6.1,ps,schematic_measurement,0.5 V crossing; retained through next rising CLK
+Modified TSPC DFF,hold_D_falling,-8.0,ps,schematic_measurement,0.5 V crossing; retained through next rising CLK
+Modified TSPC DFF,hold_max,6.1,ps,derived_from_measurements,Maximum of signed hold samples
+Modified TSPC DFF,clock_to_q_LH,18.43,ps,schematic_measurement,0.5 V crossing; 0.1 ps maxstep
+Modified TSPC DFF,clock_to_q_HL,24.83,ps,schematic_measurement,0.5 V crossing; 0.1 ps maxstep
+Modified TSPC DFF,clock_to_q_mean,21.63,ps,derived_from_measurements,Mean of LH and HL
+Modified TSPC DFF,average_supply_power,0.9939,uW,schematic_measurement,500 MHz CLK; 3-7 ns window
+Modified TSPC DFF,open_loop_sample_pass,25,GHz,frequency_sweep_result,Independent data source; observed interval
+Modified TSPC DFF,closed_loop_last_amplitude_pass,32,GHz,frequency_sweep_result,QB feeds D; Q minimum about 0.06 V
+Modified TSPC DFF,closed_loop_first_amplitude_fail,33,GHz,frequency_sweep_result,QB feeds D; Q minimum about 0.32 V
+Modified TSPC DFF,two_dff_path_estimate,25.89,GHz,derived_from_measurements,Ideal estimate uses worst clock-to-Q and setup
+Modified TSPC DFF,open_loop_startup_fail_28_ghz,28,GHz,frequency_sweep_result,First high capture misses 0.9 V
+Modified TSPC DFF,open_loop_startup_fail_29_ghz,29,GHz,frequency_sweep_result,First high capture misses 0.9 V
+Modified TSPC DFF,open_loop_startup_fail_30_ghz,30,GHz,frequency_sweep_result,First high capture misses 0.9 V
+Modified TSPC DFF,closed_loop_q_min_31_ghz,0.005,V,approximate_waveform_readout,"QB feedback, amplitude pass"
+Modified TSPC DFF,closed_loop_q_min_32_ghz,0.06,V,approximate_waveform_readout,"QB feedback, amplitude pass"
+Modified TSPC DFF,closed_loop_q_min_33_ghz,0.32,V,approximate_waveform_readout,"QB feedback, amplitude fail"
+Modified TSPC DFF,closed_loop_q_max_31_ghz,1.03,V,approximate_waveform_readout,"QB feedback, amplitude pass"
+Modified TSPC DFF,closed_loop_q_max_32_ghz,1.03,V,approximate_waveform_readout,"QB feedback, amplitude pass"
+Modified TSPC DFF,closed_loop_q_max_33_ghz,1.04,V,approximate_waveform_readout,"QB feedback, overall amplitude fail due to Q minimum"

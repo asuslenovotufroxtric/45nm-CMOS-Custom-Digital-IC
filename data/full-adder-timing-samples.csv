@@ -1,0 +1,15 @@
+metric,original_ps,compound_ps,condition
+sum_rise,42.8132,19.9173,VPULSE selected output slew
+sum_fall,31.3712,15.9772,VPULSE selected output slew
+cout_rise,17.0641,19.8456,VPULSE selected output slew
+cout_fall,14.1496,17.6934,VPULSE selected output slew
+sum_tpLH,27.3128,67.0201,PWL Original Cin to S (A=0 B=1); Compound B to S (A=0 Cin=1)
+sum_tpHL,19.7054,49.8797,PWL Original Cin to S (A=0 B=1); Compound B to S (A=0 Cin=1)
+sum_tpd_avg,23.5091,58.4499,PWL mean of the selected Sum arc edges
+cout_tpLH,76.1594,31.1116,PWL B to Cout at A=0 Cin=1
+cout_tpHL,70.7125,47.8769,PWL B to Cout at A=0 Cin=1
+cout_tpd_avg,73.4359,39.4943,PWL mean of the selected Carry arc edges
+sum_tpLH_vpulse,28.0169,,VPULSE Original sample
+sum_tpHL_vpulse,19.3905,,VPULSE Original sample
+sum_tpd_avg_vpulse,23.7037,,VPULSE Original sample
+cout_tpLH_vpulse,38.5702,,VPULSE Original sample
